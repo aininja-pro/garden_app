@@ -1,26 +1,72 @@
 @import "tailwindcss";
 
+@theme {
+  /* === Colors === */
+  --color-primary:    #4a7c59;
+  --color-primary-dark: #3a6247;
+  --color-primary-light: #6a9c79;
+  --color-secondary:  #8b6914;
+  --color-secondary-dark: #6e5210;
+  --color-accent:     #c1440e;
+  --color-accent-dark: #a03509;
+  --color-background: #f5f0e8;
+  --color-surface:    #ede7d9;
+  --color-surface-raised: #e5dece;
+  --color-text:       #2d2a22;
+  --color-text-muted: #6b6556;
+  --color-border:     #d4ccba;
+
+  /* === Typography === */
+  --font-heading: var(--font-fraunces), Georgia, serif;
+  --font-body:    var(--font-inter), system-ui, sans-serif;
+  --font-mono:    var(--font-jetbrains-mono), "JetBrains Mono", monospace;
+
+  /* === Spacing scale (augment Tailwind's defaults) === */
+  --spacing-18: 4.5rem;
+  --spacing-22: 5.5rem;
+
+  /* === Border radius === */
+  --radius-card: 0.75rem;
+  --radius-button: 0.5rem;
+}
+
+/* ---- Base styles ---- */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  color-scheme: light;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* ---- Scrollbar (subtle, earthy) ---- */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-surface);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}
+
+/* ---- Utility animations ---- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out both;
 }

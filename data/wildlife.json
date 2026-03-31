@@ -1,0 +1,114 @@
+[
+  {
+    "id": "monarch",
+    "commonName": "Monarch Butterfly",
+    "type": "butterfly",
+    "attractedBy": {
+      "plants": ["asclepias-tuberosa", "echinacea-purpurea", "monarda-fistulosa"],
+      "habitat": ["open sunny areas", "meadow edges", "sheltered nectaring spots"],
+      "waterSource": false
+    },
+    "peakMonths": [5, 6, 8, 9],
+    "region": "north-america",
+    "ecologicalRole": "Long-distance pollinator and indicator species for ecosystem health; declining populations signal broader insect collapse.",
+    "funFact": "A monarch can travel up to 3,000 miles to its overwintering site in Mexico — fueled almost entirely by nectar from native wildflowers."
+  },
+  {
+    "id": "ruby-throated-hummingbird",
+    "commonName": "Ruby-throated Hummingbird",
+    "type": "bird",
+    "attractedBy": {
+      "plants": ["monarda-fistulosa", "aquilegia-canadensis", "penstemon-digitalis"],
+      "habitat": ["woodland edges", "open gardens", "near water features"],
+      "waterSource": true
+    },
+    "peakMonths": [5, 6, 7, 8, 9],
+    "region": "eastern-north-america",
+    "ecologicalRole": "Primary pollinator for tubular red and orange flowers; their migration timing co-evolved with native wildflower bloom cycles.",
+    "funFact": "Ruby-throated hummingbirds beat their wings 53 times per second and can remember every flower they've visited."
+  },
+  {
+    "id": "eastern-bumblebee",
+    "commonName": "Eastern Bumblebee",
+    "type": "pollinator",
+    "attractedBy": {
+      "plants": ["echinacea-purpurea", "monarda-fistulosa", "sambucus-canadensis", "penstemon-digitalis"],
+      "habitat": ["bare ground patches for nesting", "brush piles", "undisturbed lawn areas"],
+      "waterSource": false
+    },
+    "peakMonths": [4, 5, 6, 7, 8, 9],
+    "region": "eastern-north-america",
+    "ecologicalRole": "Buzz pollination specialist — vibrates at exactly the right frequency to release pollen from tomatoes, peppers, and many native plants.",
+    "funFact": "Bumblebees are one of the few insects that can regulate their body temperature, allowing them to fly in cold weather when honeybees can't."
+  },
+  {
+    "id": "american-goldfinch",
+    "commonName": "American Goldfinch",
+    "type": "bird",
+    "attractedBy": {
+      "plants": ["echinacea-purpurea", "rudbeckia-hirta", "schizachyrium-scoparium"],
+      "habitat": ["open areas with seed-bearing plants", "shrub edges", "weedy patches"],
+      "waterSource": true
+    },
+    "peakMonths": [7, 8, 9, 10, 11, 12, 1, 2],
+    "region": "north-america",
+    "ecologicalRole": "Strict seed eater that delays nesting until late summer to coincide with native seed availability; disperses seeds across large distances.",
+    "funFact": "American Goldfinches are one of the latest nesting birds — they wait until mid-summer when native thistle and coneflower seeds ripen to line their nests."
+  },
+  {
+    "id": "cedar-waxwing",
+    "commonName": "Cedar Waxwing",
+    "type": "bird",
+    "attractedBy": {
+      "plants": ["sambucus-canadensis", "ilex-verticillata", "viburnum-dentatum"],
+      "habitat": ["berry-producing shrub edges", "near water", "forest borders"],
+      "waterSource": true
+    },
+    "peakMonths": [9, 10, 11, 12, 1, 2, 3],
+    "region": "north-america",
+    "ecologicalRole": "Major berry disperser; flocks can strip a fruiting shrub in minutes, spreading seeds across large areas.",
+    "funFact": "Cedar Waxwings are one of the few birds that can survive on fruit alone — they're occasionally found drunk after eating fermented berries."
+  },
+  {
+    "id": "ladybug",
+    "commonName": "Ladybug (Lady Beetle)",
+    "type": "beneficial-insect",
+    "attractedBy": {
+      "plants": ["echinacea-purpurea", "rudbeckia-hirta", "sambucus-canadensis"],
+      "habitat": ["diverse plantings with aphid colonies nearby", "leaf litter", "brush piles"],
+      "waterSource": false
+    },
+    "peakMonths": [4, 5, 6, 7, 8, 9],
+    "region": "north-america",
+    "ecologicalRole": "Voracious aphid predator — one adult ladybug eats up to 5,000 aphids in its lifetime; larvae are even more aggressive hunters.",
+    "funFact": "A ladybug's spots warn predators it tastes terrible — it can 'bleed' a foul-smelling liquid from its leg joints when threatened."
+  },
+  {
+    "id": "eastern-bluebird",
+    "commonName": "Eastern Bluebird",
+    "type": "bird",
+    "attractedBy": {
+      "plants": ["ilex-verticillata", "viburnum-dentatum", "sambucus-canadensis"],
+      "habitat": ["open areas with low grass", "nest boxes", "near fruit-bearing shrubs"],
+      "waterSource": true
+    },
+    "peakMonths": [3, 4, 5, 6, 7, 8, 9, 10, 11],
+    "region": "eastern-north-america",
+    "ecologicalRole": "Insect hunter that targets grasshoppers, beetles, and caterpillars; switches to native berries in winter when insects are scarce.",
+    "funFact": "Eastern Bluebirds nearly went extinct in the mid-20th century due to nest site competition from house sparrows — nest boxes restored their population."
+  },
+  {
+    "id": "swallowtail-butterfly",
+    "commonName": "Swallowtail Butterflies",
+    "type": "butterfly",
+    "attractedBy": {
+      "plants": ["echinacea-purpurea", "monarda-fistulosa", "asclepias-tuberosa", "penstemon-digitalis"],
+      "habitat": ["open sunny gardens", "woodland edges", "near host trees"],
+      "waterSource": false
+    },
+    "peakMonths": [5, 6, 7, 8, 9],
+    "region": "north-america",
+    "ecologicalRole": "Large-bodied pollinators that access deep-throated flowers; caterpillars feed on specific host trees including wild cherry, tulip poplar, and spicebush.",
+    "funFact": "The Giant Swallowtail caterpillar looks exactly like a bird dropping — a remarkable defense that fools most predators."
+  }
+]
